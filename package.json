@@ -40,7 +40,7 @@
     "compile": "rollup -c build/rollup.config.js",
     "build": "npm run test && npm run copy-files && npm run build-performance && npm run jsdoc",
     "dev": "nodemon --exec \"npm run eslint && npm run compile\" --watch src/ --watch test/ -e js,html",
-    "test": "npm run compile && npm run run-karma && npm run test-jsdom"
+    "test": "npm run eslint && npm run compile && npm run run-karma && npm run test-jsdom"
   },
   "devDependencies": {
     "@babel/core": "^7.26.10",

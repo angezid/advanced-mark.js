@@ -12,7 +12,6 @@ describe('using CSS Custom Highlight API', () => {
 
   it('should create expected number of Range objects', done => {
     let instance = new Mark($ctx[0]),
-      // eslint-disable-next-line
       highlight = new Highlight(),
       array = ['lorem', 'ipsum', 'dolor'];
 

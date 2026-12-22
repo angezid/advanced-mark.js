@@ -12,7 +12,6 @@ describe('customize a iframe\'s style when using the Highlight API', () => {
 
   it('should create expected number of Range objects and add style to iframe head', done => {
     let instance = new Mark($ctx[0]),
-      // eslint-disable-next-line
       highlight = new Highlight(),
       array = ['lorem', 'ipsum', 'dolor'],
       iframeStyle = { style: '::highlight(advanced-markjs) { color:red; }' };

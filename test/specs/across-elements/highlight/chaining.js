@@ -13,7 +13,6 @@ describe('using Highlight API', () => {
   it('should create expected number of Range objects when chaining', done => {
     let count = 0;
     const instance = new Mark($ctx[0]),
-      // eslint-disable-next-line
       highlight = new Highlight();
 
     const options = {

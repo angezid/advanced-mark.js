@@ -13,7 +13,6 @@ describe('delete ranges from Highlight object except', () => {
 
   it('should delete Range objects with \'exclude\' option', done => {
     let instance = new Mark($ctx[0]),
-      // eslint-disable-next-line
       highlight = new Highlight();
 
     instance.mark('lorem ipsum dolor', {

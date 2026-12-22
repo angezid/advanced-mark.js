@@ -12,7 +12,6 @@ describe('using CSS Custom Highlight API', () => {
 
   it('should create expected number of Range objects with \'rangeAcrossElements: false\'', done => {
     let instance = new Mark($ctx[0]),
-      // eslint-disable-next-line
       highlight = new Highlight(),
       str = 'lorem ipsum dolor';
 
@@ -74,7 +73,6 @@ describe('using CSS Custom Highlight API', () => {
 
   it('should create expected number of single ranges for matches across elements', done => {
     let instance = new Mark($ctx[0]),
-      // eslint-disable-next-line
       highlight = new Highlight(),
       str = 'lorem ipsum dolor';
 

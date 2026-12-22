@@ -40,7 +40,6 @@ describe('delete ranges from Highlight object', () => {
     const options = {
       'diacritics': false,
       'highlightName': name,
-      // eslint-disable-next-line
       'highlight': new Highlight(),
     };
     return options;
@@ -48,7 +47,6 @@ describe('delete ranges from Highlight object', () => {
 
   it('should not delete anything from Highlight object with the default name when specify other name', done => {
     const instance = new Mark($ctx[0]),
-      // eslint-disable-next-line
       highlight = new Highlight();
 
     instance.mark('lorem ipsum dolor', {
@@ -70,7 +68,6 @@ describe('delete ranges from Highlight object', () => {
 
   it('should delete all StaticRange objects from Highlight object using its default name', done => {
     const instance = new Mark($ctx[0]),
-      // eslint-disable-next-line
       highlight = new Highlight();
 
     instance.mark('lorem ipsum dolor', {
@@ -90,7 +87,6 @@ describe('delete ranges from Highlight object', () => {
   });
 
   it('should not remove all mark elements when using \'highlight\' option', done => {
-    // eslint-disable-next-line
     const highlight = new Highlight();
 
     new Mark($ctx2[0]).unmark({

@@ -21,7 +21,6 @@ describe('markRegExp with separateGroups option and using Highlight API', functi
   });
 
   it(message, done => {
-    // eslint-disable-next-line
     const highlight = new Highlight();
 
     new Mark($ctx[0]).markRegExp(groupReg, {
@@ -38,7 +37,6 @@ describe('markRegExp with separateGroups option and using Highlight API', functi
   });
 
   it('should count filtered separate groups', done => {
-    // eslint-disable-next-line
     const highlight = new Highlight();
 
     new Mark($ctx[0]).markRegExp(groupReg, {
@@ -62,7 +60,6 @@ describe('markRegExp with separateGroups option and using Highlight API', functi
   });
 
   it(message + 'with nested group in filtered out one', done => {
-    // eslint-disable-next-line
     const highlight = new Highlight();
 
     new Mark($ctx[0]).markRegExp(nestedGr, {
@@ -87,7 +84,6 @@ describe('markRegExp with separateGroups option and using Highlight API', functi
   });
 
   it(message + 'with nested group', done => {
-    // eslint-disable-next-line
     const highlight = new Highlight();
 
     new Mark($ctx[0]).markRegExp(nestedGr, {

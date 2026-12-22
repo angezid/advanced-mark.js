@@ -14,7 +14,6 @@ describe('type of callback\'s first parameter', () => {
   it('filter callback first parameter should be Text', done => {
     let run = 0;
     const instance = new Mark($ctx[0]),
-      // eslint-disable-next-line
       highlight = new Highlight();
 
     instance.mark('lorem ipsum dolor', {
@@ -36,7 +35,6 @@ describe('type of callback\'s first parameter', () => {
   it('each callback first parameter should be StaticRange', done => {
     let run = -1;
     const instance = new Mark($ctx[0]),
-      // eslint-disable-next-line
       highlight = new Highlight();
 
     instance.mark('lorem ipsum dolor', {
@@ -59,7 +57,6 @@ describe('type of callback\'s first parameter', () => {
   it('each callback first parameter should be Range', done => {
     let run = -1;
     const instance = new Mark($ctx[0]),
-      // eslint-disable-next-line
       highlight = new Highlight();
 
     instance.mark('lorem ipsum dolor', {

@@ -67,7 +67,6 @@ class Mark {
     }
 
     const win = val && val.window || window,
-      // eslint-disable-next-line
       highlight = val && val.highlight && val.highlight instanceof Highlight;
 
     this._opt = Object.assign({}, {
@@ -1790,7 +1789,6 @@ class Mark {
 
     if (highlight) {
       const name = this.opt.highlightName,
-        // eslint-disable-next-line
         registry = CSS.highlights;
 
       if (this.rangeArray.length) {
